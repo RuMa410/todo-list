@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Список задач</h1>
+        
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="Введите новую задачу..." autocomplete="off">
+            <button id="add-btn">Добавить</button>
+        </div>
+        
+        <ul id="task-list">
+            <!-- Задачи будут добавляться здесь динамически -->
+        </ul>
+        
+        <div class="stats">
+            <span id="task-count">0 задач</span>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
